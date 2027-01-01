@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 432" width="1000" height="432" role="img" aria-label="GitHub overview: 1235 contributions in the last year, 72 commits, 13 public repositories, current streak 28 days, longest streak 84 days.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 432" width="1000" height="432" role="img" aria-label="GitHub overview: 1245 contributions in the last year, 72 commits, 13 public repositories, current streak 29 days, longest streak 84 days.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#101a2c"/></linearGradient>
     <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2ea44f"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="999" height="431" rx="12" fill="url(#bg)" stroke="#30363d"/>
   <text x="28" y="40" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">GitHub Overview</text>
-<text x="972" y="38" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1.5" fill="#7d8590">SINCE MAY 2026 · UPDATED 31 DEC 2026</text>
+<text x="972" y="38" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="1.5" fill="#7d8590">SINCE MAY 2026 · UPDATED 01 JAN 2027</text>
 <g>
   <rect x="24" y="64" width="148" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
   <rect x="38" y="64" width="120" height="3" rx="1.5" fill="#2ea44f"/>
-  <text x="40" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">1,235</text>
+  <text x="40" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">1,245</text>
   <text x="40" y="131" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" letter-spacing="1.5" fill="#8b949e">CONTRIBUTIONS</text>
 </g>
 <g>
@@ -27,13 +27,13 @@
 <g>
   <rect x="504" y="64" width="148" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
   <rect x="518" y="64" width="120" height="3" rx="1.5" fill="#f0883e"/>
-  <text x="520" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">130</text>
+  <text x="520" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">131</text>
   <text x="520" y="131" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" letter-spacing="1.5" fill="#8b949e">ACTIVE DAYS</text>
 </g>
 <g>
   <rect x="664" y="64" width="148" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
   <rect x="678" y="64" width="120" height="3" rx="1.5" fill="#f2c811"/>
-  <text x="680" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">28</text>
+  <text x="680" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">29</text>
   <text x="680" y="131" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" letter-spacing="1.5" fill="#8b949e">CURRENT STREAK</text>
 </g>
 <g>
@@ -44,54 +44,59 @@
 </g>
 <rect x="24" y="168" width="584" height="240" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="44" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" fill="#7d8590">CONTRIBUTIONS PER MONTH</text>
-<rect x="58.5" y="369" width="39" height="3" rx="5" fill="url(#bar)">
+<rect x="56.7" y="369" width="35" height="3" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="3" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="369" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="78.0" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">5</text>
-<text x="78.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">May</text>
-<rect x="126.5" y="360" width="39" height="12" rx="5" fill="url(#bar)">
+<text x="74.2" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">5</text>
+<text x="74.2" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">May</text>
+<rect x="117.2" y="360" width="35" height="12" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="12" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="360" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="146.0" y="352" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">36</text>
-<text x="146.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Jun</text>
-<rect x="194.5" y="369" width="39" height="3" rx="5" fill="url(#bar)">
+<text x="134.7" y="352" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">36</text>
+<text x="134.7" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Jun</text>
+<rect x="177.6" y="369" width="35" height="3" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="3" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="369" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="214.0" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">6</text>
-<text x="214.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Jul</text>
-<rect x="262.5" y="369" width="39" height="3" rx="5" fill="url(#bar)">
+<text x="195.1" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">6</text>
+<text x="195.1" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Jul</text>
+<rect x="238.1" y="369" width="35" height="3" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="3" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="369" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="282.0" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">8</text>
-<text x="282.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Aug</text>
-<rect x="330.5" y="343" width="39" height="29" rx="5" fill="url(#bar)">
+<text x="255.6" y="361" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">8</text>
+<text x="255.6" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Aug</text>
+<rect x="298.5" y="343" width="35" height="29" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="29" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="343" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="350.0" y="335" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">91</text>
-<text x="350.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Sep</text>
-<rect x="398.5" y="240" width="39" height="132" rx="5" fill="url(#bar)">
+<text x="316.0" y="335" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">91</text>
+<text x="316.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Sep</text>
+<rect x="358.9" y="240" width="35" height="132" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="132" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="240" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="418.0" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">411</text>
-<text x="418.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Oct</text>
-<rect x="466.5" y="243" width="39" height="129" rx="5" fill="url(#bar)">
+<text x="376.4" y="232" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">411</text>
+<text x="376.4" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Oct</text>
+<rect x="419.4" y="243" width="35" height="129" rx="5" fill="url(#bar)">
     <animate attributeName="height" from="0" to="129" dur="0.9s" begin="0s" fill="freeze"/>
     <animate attributeName="y" from="372" to="243" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="486.0" y="235" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">403</text>
-<text x="486.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Nov</text>
-<rect x="534.5" y="284" width="39" height="88" rx="5" fill="url(#bar)">
-    <animate attributeName="height" from="0" to="88" dur="0.9s" begin="0s" fill="freeze"/>
-    <animate attributeName="y" from="372" to="284" dur="0.9s" begin="0s" fill="freeze"/>
+<text x="436.9" y="235" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">403</text>
+<text x="436.9" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Nov</text>
+<rect x="479.8" y="280" width="35" height="92" rx="5" fill="url(#bar)">
+    <animate attributeName="height" from="0" to="92" dur="0.9s" begin="0s" fill="freeze"/>
+    <animate attributeName="y" from="372" to="280" dur="0.9s" begin="0s" fill="freeze"/>
   </rect>
-<text x="554.0" y="276" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">275</text>
-<text x="554.0" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Dec</text>
+<text x="497.3" y="272" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" fill="#c9d1d9">285</text>
+<text x="497.3" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Dec</text>
+<rect x="540.3" y="369" width="35" height="3" rx="5" fill="#21262d">
+    <animate attributeName="height" from="0" to="3" dur="0.9s" begin="0s" fill="freeze"/>
+    <animate attributeName="y" from="372" to="369" dur="0.9s" begin="0s" fill="freeze"/>
+  </rect>
+<text x="557.8" y="392" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">Jan</text>
 <line x1="44" y1="376" x2="588" y2="376" stroke="#30363d"/>
 <rect x="620" y="168" width="356" height="240" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="640" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" letter-spacing="2" fill="#7d8590">TOP LANGUAGES</text>
